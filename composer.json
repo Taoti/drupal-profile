@@ -15,7 +15,7 @@
     "drupal/gin_login": "^2.0",
     "drupal/gin_toolbar": "^2.1 || ^3.0",
     "drupal/inline_entity_form": "^1.0 || ^3.0@RC",
-    "drupal/media_directories": "^2.2@beta",
+    "drupal/media_directories": "^2.2@beta || ^3.0.1",
     "drupal/metatag": "^2.0",
     "drupal/paragraphs": "^1.5",
     "drupal/pathauto": "^1.3",
